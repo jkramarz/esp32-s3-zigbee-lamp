@@ -1,0 +1,62 @@
+#include <zephyr/dt-bindings/display/panel.h>
+#include <zephyr/dt-bindings/pinctrl/esp32s3-pinctrl.h>
+
+/ {
+    lamp_backlight: lamp-backlight {
+        compatible = "gpio-leds";
+        lcd-light {
+            gpios = <&gpio1 6 GPIO_ACTIVE_HIGH>; /* GPIO38 */
+        };
+    };
+
+    lamp_dbi: lamp-display-bus {
+        compatible = "zephyr,mipi-dbi-spi";
+        spi-dev = <&spi3>;
+        dc-gpios = <&gpio1 13 GPIO_ACTIVE_HIGH>; /* GPIO45 */
+        reset-gpios = <&gpio0 21 GPIO_ACTIVE_LOW>;
+        write-only;
+        #address-cells = <1>;
+        #size-cells = <0>;
+
+        lamp_lcd: lcd@0 {
+            compatible = "sitronix,st7789v";
+            reg = <0>;
+            zephyr,deferred-init;
+            mipi-max-frequency = <20000000>;
+            mipi-mode = "MIPI_DBI_MODE_SPI_4WIRE";
+            width = <135>;
+            height = <240>;
+            x-offset = <52>;
+            y-offset = <40>;
+            mdac = <0>;
+            pixel-format = <PANEL_PIXEL_FORMAT_RGB_565>;
+        };
+    };
+};
+
+&pinctrl {
+    lamp_spi_default: lamp_spi_default {
+        group1 {
+            pinmux = <SPIM3_MOSI_GPIO39>, <SPIM3_SCLK_GPIO40>;
+        };
+    };
+};
+
+&spi3 {
+    status = "okay";
+    #address-cells = <1>;
+    #size-cells = <0>;
+    pinctrl-0 = <&lamp_spi_default>;
+    pinctrl-names = "default";
+    cs-gpios = <&gpio1 9 GPIO_ACTIVE_LOW>; /* GPIO41 */
+};
+/* Keep the bench session journal in the unused tail of the 8 MiB flash. */
+&flash0 {
+    partitions {
+        zigbee_session_partition: partition@7d0000 {
+            compatible = "zephyr,mapped-partition";
+            label = "zigbee-session";
+            reg = <0x7d0000 0x30000>;
+        };
+    };
+};

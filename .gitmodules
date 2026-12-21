@@ -1,0 +1,3 @@
+[submodule "deps/zsdr"]
+	path = deps/zsdr
+	url = https://github.com/cyber-murmel/zsdr.git

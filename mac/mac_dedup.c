@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #include "mac_dedup.h"
 
 static bool same_sender(const struct mac_address *a, const struct mac_address *b)

@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #include "association.h"
 #include "onoff.h"
 #include "parent_watch.h"

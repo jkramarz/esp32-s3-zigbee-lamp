@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #include "zdo_lamp.h"
 #include "onoff.h"
 #include "zcl_basic.h"

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Run finite bidirectional WPAN tests on two Zephyr wpan shell ports."""
 import argparse
 import re

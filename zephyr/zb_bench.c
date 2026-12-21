@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 /* StickS3 lamp and optional private test Trust Center. */
 #include "zb_bench.h"
 #include "association.h"

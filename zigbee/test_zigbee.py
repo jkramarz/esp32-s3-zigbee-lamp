@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Compile the portable association and On/Off functions with strict checks."""
 import os
 from pathlib import Path

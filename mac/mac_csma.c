@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #include "mac_csma.h"
 
 #include <stddef.h>

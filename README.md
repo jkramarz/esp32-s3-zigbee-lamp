@@ -65,3 +65,11 @@ python3 mac/test_mac_rx.py
 ## Verified status
 
 The dedicated ZHA image completed an over-the-air join, a full ZHA interview, the Trust Center link-key update, and two On/Off cycles against a Home Assistant coordinator; see [ZHA.md](ZHA.md) and the research repository notes. The S1 radio delivery and RF timing gates and S2 production CCA calibration remain open. The prototype stores network security material in unencrypted Zephyr NVS and is not product-qualified.
+
+## License
+
+GPL-3.0-or-later, Copyright (C) 2026 Jakub Kramarz. See [LICENSE](LICENSE)
+and [NOTICE](NOTICE). The firmware is a combined work built on the
+GPL-3.0-or-later `zsdr` radio and Zigbee stack and links Apache-2.0
+Zephyr, Espressif HAL, and MCUboot components; the NOTICE file carries
+the upstream attribution and the license-compatibility note.

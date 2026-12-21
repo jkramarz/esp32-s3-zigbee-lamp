@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Stage the project's WPAN, MAC and Zigbee bench into the pinned zsdr checkout."""
 import argparse
 from pathlib import Path

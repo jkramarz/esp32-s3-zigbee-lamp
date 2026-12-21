@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Reproduce the two-board S1 functional and delivery scores from a saved log."""
 import argparse
 from itertools import product

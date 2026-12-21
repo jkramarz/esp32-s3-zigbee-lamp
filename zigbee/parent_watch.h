@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #ifndef STICKS3_PARENT_WATCH_H
 #define STICKS3_PARENT_WATCH_H
 

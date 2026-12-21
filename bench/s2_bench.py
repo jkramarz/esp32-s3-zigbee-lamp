@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Exercise the lamp MAC and channel assessment against the second StickS3."""
 import argparse
 from contextlib import ExitStack

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Build and flash the ZHA lamp image on a StickS3 (ESP32-S3, Zephyr).
 
 Two subcommands, run with the bench venv python (it carries west, CMake,

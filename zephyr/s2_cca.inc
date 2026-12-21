@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 /* Included in the pinned zsdr driver so CCA shares its RF and PHY locks. */
 #define CCA_PAIRS 512U
 #define CCA_WORDS (CCA_PAIRS * IEEE154_DSP_DECIM + IEEE154_DSP_NTAPS - IEEE154_DSP_DECIM)

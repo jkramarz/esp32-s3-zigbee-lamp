@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Read a StickS3 benchmark shell over USB with pyserial installed."""
 import argparse
 import time

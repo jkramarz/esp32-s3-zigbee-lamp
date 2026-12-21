@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #include "mac_ack.h"
 
 bool mac_ack_wait_begin(struct mac_ack_wait *wait, uint8_t sequence,

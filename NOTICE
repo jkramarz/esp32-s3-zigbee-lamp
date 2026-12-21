@@ -1,0 +1,44 @@
+ESP32-S3 Zigbee lamp firmware
+Copyright (C) 2026 Jakub Kramarz
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This firmware is a combined work built on the upstream projects listed
+below. Their copyright notices and license terms travel with the
+combined image; the complete license texts are available at the linked
+repositories. The full GNU General Public License version 3 text is in
+the LICENSE file, and the Apache-2.0 text for the components below is
+at https://www.apache.org/licenses/LICENSE-2.0.
+
+- zsdr - software IEEE 802.15.4 radio and Zigbee stack for Zephyr
+  Copyright the zsdr authors
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Pinned at cf3879e4bd3257ceaf2350a79133ed9a63729817 (submodule
+  deps/zsdr), https://github.com/cyber-murmel/zsdr
+  The lamp application stages its sources into the zsdr WPAN benchmark
+  application, patches its driver and build files, and links its radio
+  and Zigbee libraries into the firmware image.
+
+- Zephyr RTOS
+  Copyright the Zephyr Project contributors
+  SPDX-License-Identifier: Apache-2.0
+  Pinned via the zsdr west manifest as cyber-murmel/zephyr at
+  ddc63b309934e5c6641c38ef9006577ecd22b2a6,
+  https://github.com/zephyrproject-rtos/zephyr
+
+- Espressif hardware abstraction (hal_espressif, ESP-IDF components)
+  Copyright Espressif Systems and the hal_espressif contributors
+  SPDX-License-Identifier: Apache-2.0
+  Pinned via the zsdr west manifest as cyber-murmel/hal_espressif at
+  bc20b3f8bfb02b9d2f010a38e9c4cb36559ab024,
+  https://github.com/espressif/esp-idf
+
+- MCUboot bootloader
+  Copyright the MCUboot contributors
+  SPDX-License-Identifier: Apache-2.0
+  Pulled in by the Zephyr sysbuild used for signed images,
+  https://github.com/mcuboot/mcuboot
+
+License compatibility note: the combined work is distributed under
+GPL-3.0-or-later because the zsdr application, driver, and Zigbee code
+it incorporates is GPL-3.0-or-later. The Apache-2.0 components above
+may be combined with GPLv3 works; their notices are preserved here.

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Run a private, ephemeral Zigbee Trust Center and lamp test on two StickS3s."""
 import argparse
 from contextlib import ExitStack

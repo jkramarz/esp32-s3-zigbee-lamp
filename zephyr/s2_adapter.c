@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 /* WPAN bench glue. The portable MAC remains independent of Zephyr. */
 #include "s2_adapter.h"
 #include "mac_csma.h"

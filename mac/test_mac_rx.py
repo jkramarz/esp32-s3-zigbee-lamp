@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Test the portable MAC and optionally replay the bench's channel-15 PCAP."""
 import argparse
 import os

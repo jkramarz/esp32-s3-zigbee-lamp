@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #include "parent_watch.h"
 
 void parent_watch_poll(struct parent_watch *watch, bool acked, uint32_t now)

@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #ifndef STICKS3_S2_ADAPTER_H
 #define STICKS3_S2_ADAPTER_H
 

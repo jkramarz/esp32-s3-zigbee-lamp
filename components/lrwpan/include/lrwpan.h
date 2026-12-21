@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 #ifndef LRWPAN_H
 #define LRWPAN_H
 #include <stdbool.h>
